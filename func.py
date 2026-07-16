@@ -1,0 +1,8 @@
+a ='Haifa'
+
+
+
+
+
+
+print(a)
